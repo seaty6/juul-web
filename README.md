@@ -9,6 +9,8 @@ Original, from-scratch Web Bluetooth companion page for JUUL2-style devices.
 - GATT service/characteristic explorer with read / notify / write
 - Hit-count statistics: today, 7-day, total, daily average, streaks, CSV export
 
+See the [JUUL2 protocol guide](protocol.md) for native client implementation details and offline test vectors.
+
 ## Usage
 Open the GitHub Pages link below, tap **Connect JUUL**, shake the device until it pulses blue, then select it.
 
